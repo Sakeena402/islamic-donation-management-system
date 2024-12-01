@@ -10,7 +10,6 @@ __pycache__/
 *.log
 
 # Environment variables
-.env
 
 # Build directories
 dist/
@@ -21,10 +20,15 @@ build/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
 
 user-auth-docs.txt
 links.txt
+prompt-notes.txt
+route.txt
+extras.txt
+schemaDocument.txt
+mysqlSchema.txt
+config.bat
